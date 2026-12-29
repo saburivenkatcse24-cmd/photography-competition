@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 760" role="img" aria-labelledby="title desc">
+  <title id="title">A camera looking out over a mountain landscape</title>
+  <desc id="desc">A warm-toned illustration showing a camera on a ledge, with a mountain valley in the background.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a9b8a0"/><stop offset="1" stop-color="#e6dfca"/></linearGradient>
+    <linearGradient id="valley" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#78886e"/><stop offset="1" stop-color="#394b3f"/></linearGradient>
+    <linearGradient id="camera" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4c534b"/><stop offset="1" stop-color="#242b27"/></linearGradient>
+  </defs>
+  <rect width="920" height="760" fill="url(#sky)"/>
+  <circle cx="695" cy="173" r="72" fill="#f1e6c7" opacity=".88"/>
+  <path d="M0 410 175 218l126 143 160-212 189 251 117-139 153 166v333H0Z" fill="#75836f" opacity=".8"/>
+  <path d="m0 487 193-179 138 155 158-127 190 182 106-112 135 95v259H0Z" fill="url(#valley)"/>
+  <path d="M0 584c155-61 251-26 351 16s194 24 282-30 183-53 287-6v196H0Z" fill="#293e36"/>
+  <path d="M0 652c147-39 258-27 362 10 88 31 190 29 288-5 90-31 170-33 270-5v108H0Z" fill="#1e2d28"/>
+  <path d="M603 425h61v-30c0-13 11-24 24-24h33c13 0 24 11 24 24v30h57c20 0 36 16 36 36v163c0 20-16 36-36 36H603c-20 0-36-16-36-36V461c0-20 16-36 36-36Z" fill="url(#camera)"/>
+  <path d="M589 472h261v135H589z" fill="#313b35"/>
+  <circle cx="719" cy="537" r="78" fill="#171f1b" stroke="#87917e" stroke-width="9"/>
+  <circle cx="719" cy="537" r="52" fill="#55645a"/>
+  <circle cx="719" cy="537" r="34" fill="#a2b3a2"/>
+  <circle cx="719" cy="537" r="19" fill="#30483f"/>
+  <circle cx="706" cy="522" r="9" fill="#d9e1cd" opacity=".9"/>
+  <circle cx="826" cy="461" r="9" fill="#d8e6a0"/>
+  <path d="M0 685h920v75H0z" fill="#252923"/>
+  <text x="58" y="725" fill="#f7f5ef" font-family="Arial,sans-serif" font-size="14" letter-spacing="4">FIND YOUR FRAME · OPEN FRAME 2026</text>
+</svg>
